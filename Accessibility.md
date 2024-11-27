@@ -1,11 +1,13 @@
 https://www.bdadyslexia.org.uk/advice/employers/creating-a-dyslexia-friendly-workplace/dyslexia-friendly-style-guide
 
 ---
-Study on which fonts are easier with dyslexia to read
+Study on which fonts are easier with dyslexia to read  
+
 http://dyslexiahelp.umich.edu/sites/default/files/good_fonts_for_dyslexia_study.pdf
 
 ---
-Really good suggestions and ideas from UK central government
+Really good suggestions and ideas from UK central government  
+
 https://ukhomeoffice.github.io/accessibility-posters/
 https://ukhomeoffice.github.io/accessibility-posters/posters/accessibility-posters.pdf
 
@@ -13,11 +15,13 @@ https://ukhomeoffice.github.io/accessibility-posters/posters/accessibility-poste
 https://datasavvy.me/2018/06/06/power-bi-report-accessibility-checklist/
 
 ---
-**Designing for colourblind**
+**Designing for colourblind**  
+
 https://wearecolorblind.com/resources/collection/resources-for-designing-for-the-colorblind/
 
 ---
-Importance of colour contrast in particular for data visualization
+Importance of colour contrast in particular for data visualization  
+
 https://blog.datawrapper.de/color-contrast-check-data-vis-wcag-apca/
 
 
@@ -25,9 +29,10 @@ https://blog.datawrapper.de/color-contrast-check-data-vis-wcag-apca/
 https://www.microsoft.com/design/inclusive/
 
 ---
+Excellent list of resources for checking accessibility  
 
 https://www.accessibilitychecker.org/
-Excellent list of resources for checking accessibility
+
 
 ---
 Website accessibility advice
