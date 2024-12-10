@@ -15,4 +15,6 @@ https://mediabakerymoments.tumblr.com/
 ***     
 https://deathtothestockphoto.com/ 
 ***  
-https://pixabay.com/ cartoonstock.com
+https://pixabay.com/ 
+***  
+https://www.cartoonstock.com/
